@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>AI Assistant | Smart Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-icon">🤖</div>
+            <div class="header-text">
+                <h1>AI Assistant</h1>
+                <p>Powered by GPT-4 | Your intelligent conversation partner</p>
+            </div>
+            <div class="status">
+                <div class="status-dot"></div>
+                <span>Online</span>
+            </div>
+        </div>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="empty-state">
+                <div class="empty-state-icon">💬</div>
+                <h3>Welcome to AI Assistant!</h3>
+                <p>Ask me anything - I'm here to help you 24/7</p>
+                <p style="font-size: 12px; margin-top: 10px;">Try: "What is machine learning?" or "Tell me a joke"</p>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-container">
+            <div class="input-wrapper">
+                <div class="input-group">
+                    <textarea class="chat-input" id="userInput" placeholder="Type your message here..." rows="1"
+                        maxlength="500"></textarea>
+                    <div class="char-count">
+                        <span id="charCount">0</span>/500
+                    </div>
+                </div>
+                <button class="send-button" onclick="sendMessage()" id="sendButton">
+                    <span>Send</span>
+                    <span>📤</span>
+                </button>
+            </div>
+
+            <!-- Quick Action Buttons -->
+            <div class="quick-actions">
+                <button class="quick-btn" onclick="setQuickQuestion('What is artificial intelligence?')">🤖 What is
+                    AI?</button>
+                <button class="quick-btn" onclick="setQuickQuestion('Tell me a fun fact')">✨ Fun Fact</button>
+                <button class="quick-btn" onclick="setQuickQuestion('How are you today?')">😊 How are you?</button>
+                <button class="quick-btn" onclick="setQuickQuestion('Help me with coding')">💻 Coding Help</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
